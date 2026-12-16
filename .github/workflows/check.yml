@@ -1,0 +1,38 @@
+name: Duna 70mm – hlídač lístků
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"   # každých 10 minut (GitHub může běh zpozdit)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: duna-watch
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kontrola programu
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          HALL_CAPACITY: ${{ vars.HALL_CAPACITY }}
+          TZ: Europe/Prague
+        run: python check.py
+      - name: Uložení stavu
+        run: |
+          git config user.name "duna-watch"
+          git config user.email "actions@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "stav: aktualizace" && git push)
