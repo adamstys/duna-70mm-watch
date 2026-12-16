@@ -74,8 +74,11 @@ def fetch_events():
                 "hall": ev.get("auditorium", ""),
                 "ratio": ev.get("availabilityRatio"),
                 "soldOut": bool(ev.get("soldOut")),
-                "link": ev.get("bookingLink")
-                or f"https://tickets.cinemacity.cz/api/order/{ev['id']}?lang=cs",
+                # bookingLink je jen pro POST (v prohlížeči vrací 404);
+                # tahle adresa otevře rovnou výběr sedadel.
+                "link": ev.get("bookingRouterLaunchLink")
+                or (f"https://www.cinemacity.cz/cz/booking-router/launch/"
+                    f"{CINEMA_ID}/{ev['id']}?lang=cs"),
             }
         time.sleep(0.3)
     if dates and failed == len(dates):
