@@ -18,10 +18,11 @@ URL="${SLACK_WEBHOOK_URL:-}"
 if [ -z "$URL" ]; then
   read -r -s -p "Slack Webhook URL: " URL; echo
 fi
-case "$URL" in
-  https://hooks.slack.com/*) ;;
-  *) echo "To nevypadá jako Slack webhook (https://hooks.slack.com/...)." >&2; exit 1 ;;
-esac
+URL="$(printf '%s' "$URL" | tr -d '[:space:]')"
+if ! [[ "$URL" =~ ^https://hooks\.slack\.com/services/T[A-Z0-9]+/B[A-Z0-9]+/[A-Za-z0-9]+$ ]]; then
+  echo "To není celá Webhook URL (https://hooks.slack.com/services/T…/B…/…)." >&2
+  exit 1
+fi
 
 if [ ! -d .git ]; then
   git init -q -b main
@@ -34,6 +35,7 @@ fi
 
 if gh repo view "$REPO" >/dev/null 2>&1; then
   git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://github.com/$REPO.git"
+  git pull -q --rebase origin main   # hlídač si sám commituje state.json
   git push -u origin main
 else
   gh repo create "$REPO" --public --source=. --remote=origin --push

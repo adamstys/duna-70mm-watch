@@ -131,8 +131,20 @@ def post(url, payload):
     req = urllib.request.Request(
         url, data=json.dumps(payload).encode("utf-8"),
         headers={"Content-Type": "application/json", "User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        r.read()
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.read().decode("utf-8", "replace").strip()
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode("utf-8", "replace").strip()[:200]
+        raise RuntimeError(f"Odeslání selhalo: HTTP {e.code} {detail}") from None
+
+
+def post_slack(payload):
+    # Na chybnou adresu Slack odpoví přesměrováním na dokumentaci a HTTP 200;
+    # skutečně přijatou zprávu potvrzuje jen tělo "ok".
+    if post(SLACK_URL, payload) != "ok":
+        raise RuntimeError("Slack zprávu nepřijal – SLACK_WEBHOOK_URL není platná "
+                           "adresa webhooku (https://hooks.slack.com/services/T…/B…/…).")
 
 
 def notify(title, evs, empty="Zatím žádné 70mm termíny."):
@@ -142,8 +154,8 @@ def notify(title, evs, empty="Zatím žádné 70mm termíny."):
                            "– není kam poslat.")
     if SLACK_URL:
         for part in chunks([line(e, "slack") for e in evs] or [empty], 30000):
-            post(SLACK_URL, {"text": f"*{title}*\n{part}",
-                             "unfurl_links": False, "unfurl_media": False})
+            post_slack({"text": f"*{title}*\n{part}",
+                        "unfurl_links": False, "unfurl_media": False})
     if NTFY_TOPIC:
         for part in chunks([line(e, "md") for e in evs] or [empty]):
             post(NTFY_SERVER, {"topic": NTFY_TOPIC, "title": title,
