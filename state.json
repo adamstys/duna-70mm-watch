@@ -10,7 +10,7 @@
   "dt": "2026-12-20T14:00:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/267922?lang=cs",
-  "ratio": 0.0571,
+  "ratio": 0.0545,
   "soldOut": false
  },
  "267926": {
@@ -59,7 +59,7 @@
   "dt": "2026-12-21T22:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291588?lang=cs",
-  "ratio": 0.1584,
+  "ratio": 0.1558,
   "soldOut": false
  },
  "291589": {
@@ -108,7 +108,7 @@
   "dt": "2026-12-23T12:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/291595?lang=cs",
-  "ratio": 0.1766,
+  "ratio": 0.1714,
   "soldOut": false
  },
  "291596": {
@@ -150,7 +150,7 @@
   "dt": "2026-12-25T14:00:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299173?lang=cs",
-  "ratio": 0.2779,
+  "ratio": 0.2701,
   "soldOut": false
  },
  "299174": {
@@ -283,7 +283,7 @@
   "dt": "2026-12-28T15:40:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299192?lang=cs",
-  "ratio": 0.2831,
+  "ratio": 0.2779,
   "soldOut": false
  },
  "299193": {
@@ -318,7 +318,7 @@
   "dt": "2026-12-30T19:00:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299197?lang=cs",
-  "ratio": 0.213,
+  "ratio": 0.2104,
   "soldOut": false
  },
  "299198": {
