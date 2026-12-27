@@ -10,14 +10,14 @@
   "dt": "2026-12-27T12:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299182?lang=cs",
-  "ratio": 0.1688,
+  "ratio": 0.1558,
   "soldOut": false
  },
  "299183": {
   "dt": "2026-12-27T15:40:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299183?lang=cs",
-  "ratio": 0.1403,
+  "ratio": 0.1377,
   "soldOut": false
  },
  "299184": {
@@ -52,7 +52,7 @@
   "dt": "2026-12-30T09:00:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299188?lang=cs",
-  "ratio": 0.3195,
+  "ratio": 0.3143,
   "soldOut": false
  },
  "299189": {
@@ -122,7 +122,7 @@
   "dt": "2026-12-28T22:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299198?lang=cs",
-  "ratio": 0.2909,
+  "ratio": 0.2831,
   "soldOut": false
  },
  "299199": {
@@ -213,14 +213,14 @@
   "dt": "2027-01-02T22:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307405?lang=cs",
-  "ratio": 0.5377,
+  "ratio": 0.5299,
   "soldOut": false
  },
  "307406": {
   "dt": "2027-01-03T09:00:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307406?lang=cs",
-  "ratio": 0.5117,
+  "ratio": 0.5065,
   "soldOut": false
  },
  "307407": {
@@ -234,7 +234,7 @@
   "dt": "2027-01-03T15:40:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307408?lang=cs",
-  "ratio": 0.4026,
+  "ratio": 0.3974,
   "soldOut": false
  },
  "307409": {
@@ -290,7 +290,7 @@
   "dt": "2027-01-05T15:10:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307419?lang=cs",
-  "ratio": 0.6468,
+  "ratio": 0.6416,
   "soldOut": false
  },
  "307420": {
@@ -332,7 +332,7 @@
   "dt": "2027-01-06T21:30:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307428?lang=cs",
-  "ratio": 0.574,
+  "ratio": 0.5714,
   "soldOut": false
  }
 }
