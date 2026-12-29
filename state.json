@@ -3,7 +3,7 @@
   "dt": "2026-12-29T09:00:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299187?lang=cs",
-  "ratio": 0.2649,
+  "ratio": 0.2623,
   "soldOut": false
  },
  "299188": {
@@ -17,7 +17,7 @@
   "dt": "2026-12-29T12:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299190?lang=cs",
-  "ratio": 0.1792,
+  "ratio": 0.174,
   "soldOut": false
  },
  "299191": {
@@ -52,14 +52,14 @@
   "dt": "2026-12-30T19:00:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299197?lang=cs",
-  "ratio": 0.174,
+  "ratio": 0.1714,
   "soldOut": false
  },
  "299199": {
   "dt": "2026-12-29T22:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/299199?lang=cs",
-  "ratio": 0.226,
+  "ratio": 0.2312,
   "soldOut": false
  },
  "299200": {
@@ -94,14 +94,14 @@
   "dt": "2027-01-01T14:00:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307395?lang=cs",
-  "ratio": 0.3636,
+  "ratio": 0.361,
   "soldOut": false
  },
  "307398": {
   "dt": "2027-01-01T17:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307398?lang=cs",
-  "ratio": 0.3247,
+  "ratio": 0.3195,
   "soldOut": false
  },
  "307399": {
@@ -164,7 +164,7 @@
   "dt": "2027-01-03T15:40:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307408?lang=cs",
-  "ratio": 0.3558,
+  "ratio": 0.3506,
   "soldOut": false
  },
  "307409": {
@@ -192,14 +192,14 @@
   "dt": "2027-01-04T15:10:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307413?lang=cs",
-  "ratio": 0.613,
+  "ratio": 0.6078,
   "soldOut": false
  },
  "307414": {
   "dt": "2027-01-04T18:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307414?lang=cs",
-  "ratio": 0.4416,
+  "ratio": 0.439,
   "soldOut": false
  },
  "307415": {
@@ -227,7 +227,7 @@
   "dt": "2027-01-05T18:20:00",
   "hall": "IMAX VOLVO",
   "link": "https://www.cinemacity.cz/cz/booking-router/launch/1052/307420?lang=cs",
-  "ratio": 0.4078,
+  "ratio": 0.4052,
   "soldOut": false
  },
  "307424": {
